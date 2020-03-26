@@ -9,10 +9,10 @@ data are organized as follows:
 
   |root  
   |___ pdb  
-  |&emsp;&emsp;|___ Protein_type  
-  |&emsp;&emsp;&emsp;&emsp;|___ Virus_name  
+  |&emsp;&emsp;|___ protein_type  
+  |&emsp;&emsp;&emsp;&emsp;|___ virus_name  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ pdb_entry  
-  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [Validation](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/validation)  
+  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [validation](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/validation)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|___ [auspex](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/Auspex)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|___ [pdb-redo](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/pdb-redo)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ Isolde  
