@@ -1,0 +1,29 @@
+This folder contains PDB_REDO results for a specific pdb entry. 
+PDB-REDO is a procedure to optimize 
+crystallographic structure models, providing algorithms that make a fully 
+automated decision making system for refinement, rebuilding and validation. 
+
+If you are not an expert user, and you would like to look at a 
+standard PDB entry, you can also access the PDB-REDO results in Coot, via 
+```
+File > Fetch PDB & Map using PDB-REDO...
+```
+More info at https://pdb-redo.eu/
+
+Files:
+
+* pdb-id_final.pdb - re-refined & rebuilt structure model 	
+* pdb-id_final.cif - Re-refined & rebuilt structure model with total B-factors (mmCIF) 	
+* pdb-id_final.mtz - Map coefficients for re-refined & rebuilt structure model 	
+* pdb-id_available_homologs.json - JSON file for homologs
+* pdb-id_final.json - density fit statistics
+* wo/pdbout.txt - WHAT_CHECK report for initial model 	
+* wf/pdbout.txt - WHAT_CHECK report for re-refined & rebuilt model 	
+
+
+> PDB-REDO: Joosten, R.P., Long, F., Murshudov, G.N., Perrakis, A. (2014) The
+> PDB_REDO server for macromolecular structure model optimization. IUCrJ 1,
+> 213-220.
+
+> WHATCHECK: Hooft, R.W.W., Vriend, G., Sander, C., Abola, E.E. WHATCHECK: Errors
+> in protein structures. (1996) Nature 381, 272-272.
