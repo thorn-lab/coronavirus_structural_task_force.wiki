@@ -11,10 +11,11 @@ data are organized as follows:
   |___ pdb  
   |&emsp;&emsp;|___ protein_type  
   |&emsp;&emsp;&emsp;&emsp;|___ virus_name  
-  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ pdb_entry  
+  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [pdbid]https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/pdbid)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [validation](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/validation)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|___ [auspex](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/Auspex)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|___ [pdb-redo](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/pdb-redo)  
-  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ Isolde  
+  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [isolde](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/isolde)    
   |  
-  |___utils   
+  |___[utils](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/utils)
+  |___[outreach](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/outreach)   
