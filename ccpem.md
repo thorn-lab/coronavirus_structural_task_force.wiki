@@ -1,0 +1,1 @@
+These are manual re-refinements made with the CCP-EM suite [ISOLDE](https://www.ccpem.ac.uk/), done by Agnel Praveen Joseph. Maps were optimized with LocScale, then refined with refmac and Coot and validated with Validation:Model in the CCP-EM interface.
