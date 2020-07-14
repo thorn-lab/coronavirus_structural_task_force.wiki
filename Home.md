@@ -19,7 +19,6 @@ data are organized as follows:
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [isolde](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/isolde)    
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [ccpem](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/ccpem)  
   |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [refmac](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/refmac)  
-  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [reintegration](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/refmac) 
-  |  
+  |&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|___ [reintegration](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/refmac)  
   |___[utils](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/utils)<br>
   |___[outreach](https://github.com/thorn-lab/coronavirus_structural_task_force/wiki/outreach)   
