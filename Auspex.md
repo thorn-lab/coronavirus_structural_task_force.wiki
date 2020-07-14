@@ -5,7 +5,7 @@ Files:
 
 * pdb-id-sf.mtz - mtz file generated from ../../<pdbid>-sf.cif with CCP4 cif2mtz
 
-* multiple .png - Pictures of different scatter plots of diffraction data, depending on the type of diffraction data deposited (intensities and/or amplitude). For examples and explanations, go to auspex.de.
+* amultiple/intensity .jpg - Pictures of different scatter plots of diffraction data, depending on the type of diffraction data deposited (intensities and/or amplitude). For examples and explanations, go to auspex.de.
 	
 
 >AUSPEX: Thorn, A., Parkhurst, J.M., Emsley, P., Nicholls, R., Evans, G., Vollmar, M., Murshudov, G.N. (2017) AUSPEX: >a graphical tool for X-ray diffraction data analysis, Acta Cryst D73, 729-737.
